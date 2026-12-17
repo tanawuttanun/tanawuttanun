@@ -1,92 +1,87 @@
-<!-- Animated Gradient Header Banner -->
 <div align="center">
   <img src="./header.svg" width="100%" alt="TANAWUTTANUN Header" />
 </div>
 
-<!-- Animated Typing Subtitle -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Focusing+on+Data+%26+AI+%7C+Network+%26+IT+Support;Building+with+Node.js%2C+Express%2C+React+Native+%26+Next.js;Working+with+MySQL%2C+SQL+Server+%26+MongoDB;Open+to+Collaborate+on+Tech+%26+IT+Projects" alt="Typing Animation" />
-  </a>
-</div>
-
-<!-- Social & Status Badges -->
 <p align="center">
   <a href="https://instagram.com/san_homsilp" target="_blank">
-    <img src="https://img.shields.io/badge/@san__homsilp-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-@san__homsilp-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f172a" alt="Instagram" />
   </a>
+  &nbsp;
   <a href="https://www.facebook.com/share/1EcsZaP7Et/?mibextid=wwXIfr" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/FACEBOOK-CONNECT-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0f172a" alt="Facebook" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Online%20%26%20Building-22C55E?style=for-the-badge" alt="Online & Building" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/STATUS-ONLINE_%26_BUILDING-22C55E?style=for-the-badge&labelColor=0f172a" alt="Status" />
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=tanawuttanun&style=for-the-badge&color=7c3aed&labelColor=0f172a&label=VIEWS" alt="Profile Views" />
 </p>
 
 <br/>
 
-<!-- Row 1: About Me & GitHub Analytics -->
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>About Me</h3>
-      <ul>
-        <li><b>Focus:</b> Data / AI &amp; Network / IT Support</li>
-        <li><b>Building with:</b> Node.js, Express, React Native, Next.js</li>
-        <li><b>Databases:</b> MySQL, SQL Server, MongoDB</li>
-        <li><b>Collaboration:</b> Open to Data, AI &amp; IT Infrastructure projects</li>
-        <li><b>Contact:</b> IG <a href="https://instagram.com/san_homsilp">@san_homsilp</a></li>
-      </ul>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>GitHub Analytics</h3>
-      <img src="https://github-readme-stats.vercel.app/api?username=tanawuttanun&show_icons=true&theme=tokyonight&bg_color=161b22&border_color=30363d&title_color=a78bfa&icon_color=60a5fa&text_color=c9d1d9&count_private=true" width="100%" alt="GitHub Stats" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Row 2: Tech Stack (Clean Dark Icons) -->
-<h3 align="center">Tech Stack</h3>
-<table width="100%">
-  <tr>
-    <th width="33%" align="center">Languages</th>
-    <th width="33%" align="center">Frameworks</th>
-    <th width="34%" align="center">Databases &amp; Tools</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <img src="https://skillicons.dev/icons?i=py,html,css,js&theme=dark&perline=4" height="44" alt="Python, HTML, CSS, JS" />
-      <br/><br/>
-      <img src="https://img.shields.io/badge/-SQL-242938?style=for-the-badge" alt="SQL" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs&theme=dark&perline=4" height="44" alt="Node.js, Express, React Native, Next.js" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://skillicons.dev/icons?i=mysql,mongodb,vscode,docker&theme=dark&perline=4" height="44" alt="MySQL, MongoDB, VS Code, Docker" />
-      <br/><br/>
-      <img src="https://img.shields.io/badge/-SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Row 3: GitHub Streak & Top Languages Donut -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=tanawuttanun&theme=tokyonight&background=161b22&border=30363d&ring=a78bfa&fire=60a5fa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" height="175" alt="GitHub Streak" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanawuttanun&layout=donut&theme=tokyonight&bg_color=161b22&border_color=30363d&title_color=a78bfa&text_color=c9d1d9" height="175" alt="Top Languages" />
+  <img src="./terminal.svg" width="100%" alt="System Profile Terminal" />
 </div>
 
 <br/>
 
-<!-- Row 4: Contribution Activity (Snake Animation) -->
-<h3 align="center">Contribution Activity</h3>
+<div align="center">
+  <img src="./divider.svg" width="100%" alt="Divider" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./techstack.svg" width="100%" alt="Tech Arsenal" />
+</div>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,nodejs,express,react,nextjs,mysql,mongodb,vscode,docker&theme=dark&perline=13" alt="Tech Icons" />
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="./divider.svg" width="100%" alt="Divider" />
+</div>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LIVE_TELEMETRY-GITHUB_ANALYTICS-a78bfa?style=for-the-badge&labelColor=080c18" alt="GitHub Analytics" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tanawuttanun&show_icons=true&bg_color=080c18&border_color=3b2d6b&title_color=a78bfa&icon_color=22d3ee&text_color=cbd5e1&ring_color=22d3ee&count_private=true&include_all_commits=true&custom_title=TANAWUTTANUN+%2F%2F+STATS" height="182" alt="GitHub Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanawuttanun&layout=donut&langs_count=6&bg_color=080c18&border_color=1e3a5f&title_color=22d3ee&text_color=cbd5e1" height="182" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tanawuttanun&background=080C18&border=1E293B&stroke=1E293B&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=64748B" height="175" alt="GitHub Streak" />
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="./divider.svg" width="100%" alt="Divider" />
+</div>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CONTRIBUTION_ACTIVITY-SNAKE_ANIMATION-22d3ee?style=for-the-badge&labelColor=080c18" alt="Contribution Activity" />
+</p>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanawuttanun/tanawuttanun/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanawuttanun/tanawuttanun/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/tanawuttanun/tanawuttanun/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./footer.svg" width="100%" alt="Footer" />
 </div>

@@ -1,49 +1,185 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6d28d9">
-        <animate attributeName="stop-color" values="#6d28d9;#4f46e5;#2563eb;#6d28d9" dur="10s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="50%" stop-color="#4338ca">
-        <animate attributeName="stop-color" values="#4338ca;#2563eb;#7c3aed;#4338ca" dur="10s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="100%" stop-color="#1d4ed8">
-        <animate attributeName="stop-color" values="#1d4ed8;#7c3aed;#4f46e5;#1d4ed8" dur="10s" repeatCount="indefinite" />
-      </stop>
-    </linearGradient>
-    <clipPath id="clip">
-      <rect width="1200" height="240" rx="16" />
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="18" />
     </clipPath>
+    <clipPath id="shineClip">
+      <rect x="2" y="2" width="1196" height="316" rx="18" />
+    </clipPath>
+
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0b1024" />
+      <stop offset="100%" stop-color="#060913" />
+    </linearGradient>
+
+    <radialGradient id="auraViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auraCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auraBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="45%" stop-color="#ffffff" />
+      <stop offset="75%" stop-color="#c4b5fd" />
+      <stop offset="100%" stop-color="#67e8f9" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="shineSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#67e8f9" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.32" />
+    </linearGradient>
+
+    <filter id="neonGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="240" fill="url(#bg)" />
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="1200" height="320" fill="url(#bgBase)" />
 
     
-    <path d="M0,175 C300,225 900,125 1200,175 C1500,225 2100,125 2400,175 L2400,240 L0,240 Z" fill="rgba(255,255,255,0.14)">
+    <circle cx="240" cy="110" r="280" fill="url(#auraViolet)">
+      <animate attributeName="cx" values="240;380;240" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="110;160;110" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="940" cy="120" r="260" fill="url(#auraCyan)">
+      <animate attributeName="cx" values="940;790;940" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="120;85;120" dur="11s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="240" r="240" fill="url(#auraBlue)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="7s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <g stroke="#22d3ee" stroke-opacity="0.08" stroke-width="1">
+      <line x1="0" y1="220" x2="1200" y2="220" />
+      <line x1="0" y1="245" x2="1200" y2="245" />
+      <line x1="0" y1="270" x2="1200" y2="270" />
+      <line x1="0" y1="295" x2="1200" y2="295" />
+      <line x1="150" y1="200" x2="0" y2="320" />
+      <line x1="330" y1="200" x2="210" y2="320" />
+      <line x1="510" y1="200" x2="460" y2="320" />
+      <line x1="690" y1="200" x2="740" y2="320" />
+      <line x1="870" y1="200" x2="990" y2="320" />
+      <line x1="1050" y1="200" x2="1200" y2="320" />
+    </g>
+
+    
+    <g fill="none" stroke-width="2.5" stroke-linecap="round">
+      <path d="M22,64 L22,22 L64,22" stroke="#22d3ee" stroke-opacity="0.8" />
+      <path d="M1136,22 L1178,22 L1178,64" stroke="#a78bfa" stroke-opacity="0.8" />
+      <path d="M22,256 L22,298 L64,298" stroke="#a78bfa" stroke-opacity="0.7" />
+      <path d="M1136,298 L1178,298 L1178,256" stroke="#22d3ee" stroke-opacity="0.7" />
+    </g>
+
+    
+    <g>
+      <rect x="44" y="34" width="290" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1" />
+      <circle cx="64" cy="50" r="4" fill="#22c55e">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="78" y="55" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">root@tanawuttanun:~$ ./init</text>
+    </g>
+
+    
+    <g>
+      <rect x="966" y="34" width="190" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="988" cy="50" r="4" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="1070" y="55" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">SYSTEM // ONLINE</text>
+    </g>
+
+    
+    <circle cx="140" cy="140" r="2.5" fill="#67e8f9">
+      <animate attributeName="cy" values="155;95;155" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="290" cy="210" r="2" fill="#c4b5fd">
+      <animate attributeName="cy" values="220;160;220" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="920" cy="195" r="2.5" fill="#67e8f9">
+      <animate attributeName="cy" values="210;135;210" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.15;0.85;0.15" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1060" cy="130" r="3" fill="#a78bfa">
+      <animate attributeName="cy" values="145;85;145" dur="6.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="6.5s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <text x="600" y="156" text-anchor="middle" fill="#7c3aed" fill-opacity="0.45" filter="url(#neonGlow)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="76" font-weight="900" letter-spacing="8">TANAWUTTANUN</text>
+    <text x="600" y="156" text-anchor="middle" fill="url(#titleGrad)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="76" font-weight="900" letter-spacing="8">TANAWUTTANUN</text>
+
+    
+    <polygon points="0,0 140,0 60,320 -80,320" fill="url(#shineSweep)" clip-path="url(#shineClip)">
+      <animateTransform attributeName="transform" type="translate" from="-220 0" to="1420 0" dur="5.5s" repeatCount="indefinite" />
+    </polygon>
+
+    
+    <line x1="300" y1="180" x2="900" y2="180" stroke="url(#accentLine)" stroke-width="2" />
+    <circle cx="600" cy="180" r="4" fill="#22d3ee">
+      <animate attributeName="r" values="3;5.5;3" dur="2.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <text x="600" y="216" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2">
+      DATA &amp; AI ENTHUSIAST  •  NETWORK &amp; IT SUPPORT
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.28;0.33;1" dur="9s" repeatCount="indefinite" />
+    </text>
+    <text x="600" y="216" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2">
+      FULL-STACK BUILDER  •  NODE.JS · NEXT.JS · REACT NATIVE
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.61;0.66;1" dur="9s" repeatCount="indefinite" />
+    </text>
+    <text x="600" y="216" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2">
+      DATABASE ARCHITECTURE  •  MYSQL · SQL SERVER · MONGODB
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.94;1" dur="9s" repeatCount="indefinite" />
+    </text>
+
+    
+    <path d="M0,265 C300,305 900,225 1200,265 C1500,305 2100,225 2400,265 L2400,320 L0,320 Z" fill="url(#waveGrad1)">
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="10s" repeatCount="indefinite" />
     </path>
-    <path d="M0,195 C300,155 900,235 1200,195 C1500,155 2100,235 2400,195 L2400,240 L0,240 Z" fill="rgba(13,17,23,0.42)">
+    <path d="M0,282 C300,248 900,312 1200,282 C1500,248 2100,312 2400,282 L2400,320 L0,320 Z" fill="rgba(13,17,23,0.75)">
       <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="14s" repeatCount="indefinite" />
     </path>
-
-    
-    <circle cx="150" cy="70" r="3" fill="rgba(255,255,255,0.5)">
-      <animate attributeName="cy" values="70;52;70" dur="5s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="1050" cy="85" r="4" fill="rgba(255,255,255,0.4)">
-      <animate attributeName="cy" values="85;62;85" dur="6s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="930" cy="45" r="2.5" fill="rgba(255,255,255,0.45)">
-      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4s" repeatCount="indefinite" />
-    </circle>
-
-    
-    <text x="600" y="108" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="58" font-weight="800" letter-spacing="4">
-      TANAWUTTANUN
-    </text>
-    <text x="600" y="148" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="18" font-weight="500" letter-spacing="0.5">
-      Data &amp; AI Enthusiast  |  Network &amp; IT Support  |  Web &amp; App Developer
-    </text>
   </g>
+
+  
+  <rect x="2" y="2" width="1196" height="316" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="2" stroke-opacity="0.7" />
 </svg>

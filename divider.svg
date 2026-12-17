@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28">
+  <defs>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="80%" stop-color="#a78bfa" stop-opacity="1" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="dClip"><rect x="0" y="0" width="1200" height="28" /></clipPath>
+  </defs>
+  <g clip-path="url(#dClip)">
+    <line x1="0" y1="14" x2="1200" y2="14" stroke="#1e293b" stroke-width="2" />
+    <rect x="-240" y="12.5" width="240" height="3" fill="url(#pulse)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1480 0" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+    <polygon points="600,7 607,14 600,21 593,14" fill="#080c18" stroke="#22d3ee" stroke-width="1.8">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite" />
+    </polygon>
+  </g>
+</svg>
