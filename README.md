@@ -1,6 +1,6 @@
 <!-- Animated Gradient Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:2563eb&height=210&section=header&text=TANAWUTTANUN&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20%26%20AI%20Enthusiast%20%7C%20Network%20%26%20IT%20Support%20%7C%20Web%20%26%20App%20Developer&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="TANAWUTTANUN Header" />
+  <img src="./header.svg" width="100%" alt="TANAWUTTANUN Header" />
 </div>
 
 <!-- Animated Typing Subtitle -->
@@ -90,6 +90,3 @@
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/tanawuttanun/tanawuttanun/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
-
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:4f46e5,100:7c3aed&height=100&section=footer" width="100%" alt="Footer Wave" />
