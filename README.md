@@ -1,43 +1,95 @@
-<h1 align="center">Hi there, I'm Tanawuttanun 👋</h1>
-<p align="center">
-  <b>Data & AI Enthusiast | Network & IT Support | Web & App Developer</b>
-</p>
+<!-- Animated Gradient Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:2563eb&height=210&section=header&text=TANAWUTTANUN&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20%26%20AI%20Enthusiast%20%7C%20Network%20%26%20IT%20Support%20%7C%20Web%20%26%20App%20Developer&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="TANAWUTTANUN Header" />
+</div>
 
+<!-- Animated Typing Subtitle -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Focusing+on+Data+%26+AI+%7C+Network+%26+IT+Support;Building+with+Node.js%2C+Express%2C+React+Native+%26+Next.js;Working+with+MySQL%2C+SQL+Server+%26+MongoDB;Open+to+Collaborate+on+Tech+%26+IT+Projects" alt="Typing Animation" />
+  </a>
+</div>
+
+<!-- Social & Status Badges -->
 <p align="center">
   <a href="https://instagram.com/san_homsilp" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-san__homsilp-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/@san__homsilp-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+  <a href="https://www.facebook.com/share/1EcsZaP7Et/?mibextid=wwXIfr" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-Online%20%26%20Building-22C55E?style=for-the-badge" alt="Online & Building" />
 </p>
 
----
+<br/>
 
-### 🧑‍💻 About Me
-- 🔭 **I’m interested in:** Data / AI and Network / IT Support
-- 🌱 **I’m currently building with:** Web & Mobile Development Frameworks (Node.js, Express, React Native, Next.js)
-- 🗄️ **Experience with:** Relational & NoSQL Databases (MySQL, SQL Server, MongoDB)
-- 🤝 **Open to:** Collaborating on Data/AI, Full-Stack, and IT Infrastructure projects
-- 📫 **How to reach me:** IG [@san_homsilp](https://instagram.com/san_homsilp)
+<!-- Row 1: About Me & GitHub Analytics -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>About Me</h3>
+      <ul>
+        <li><b>Focus:</b> Data / AI &amp; Network / IT Support</li>
+        <li><b>Building with:</b> Node.js, Express, React Native, Next.js</li>
+        <li><b>Databases:</b> MySQL, SQL Server, MongoDB</li>
+        <li><b>Collaboration:</b> Open to Data, AI &amp; IT Infrastructure projects</li>
+        <li><b>Contact:</b> IG <a href="https://instagram.com/san_homsilp">@san_homsilp</a></li>
+      </ul>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>GitHub Analytics</h3>
+      <img src="https://github-readme-stats.vercel.app/api?username=tanawuttanun&show_icons=true&theme=tokyonight&bg_color=161b22&border_color=30363d&title_color=a78bfa&icon_color=60a5fa&text_color=c9d1d9&count_private=true" width="100%" alt="GitHub Stats" />
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-### 💻 Languages
-<p align="left">
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://en.wikipedia.org/wiki/SQL" target="_blank"><img
-<!--
-**tanawuttanun/tanawuttanun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Row 2: Tech Stack (Clean Dark Icons) -->
+<h3 align="center">Tech Stack</h3>
+<table width="100%">
+  <tr>
+    <th width="33%" align="center">Languages</th>
+    <th width="33%" align="center">Frameworks</th>
+    <th width="34%" align="center">Databases &amp; Tools</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=py,html,css,js&theme=dark&perline=4" height="44" alt="Python, HTML, CSS, JS" />
+      <br/><br/>
+      <img src="https://img.shields.io/badge/-SQL-242938?style=for-the-badge" alt="SQL" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs&theme=dark&perline=4" height="44" alt="Node.js, Express, React Native, Next.js" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb,vscode,docker&theme=dark&perline=4" height="44" alt="MySQL, MongoDB, VS Code, Docker" />
+      <br/><br/>
+      <img src="https://img.shields.io/badge/-SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" />
+    </td>
+  </tr>
+</table>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Row 3: GitHub Streak & Top Languages Donut -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=tanawuttanun&theme=tokyonight&background=161b22&border=30363d&ring=a78bfa&fire=60a5fa&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" height="175" alt="GitHub Streak" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanawuttanun&layout=donut&theme=tokyonight&bg_color=161b22&border_color=30363d&title_color=a78bfa&text_color=c9d1d9" height="175" alt="Top Languages" />
+</div>
+
+<br/>
+
+<!-- Row 4: Contribution Activity (Snake Animation) -->
+<h3 align="center">Contribution Activity</h3>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanawuttanun/tanawuttanun/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanawuttanun/tanawuttanun/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/tanawuttanun/tanawuttanun/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<!-- Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:4f46e5,100:7c3aed&height=100&section=footer" width="100%" alt="Footer Wave" />
