@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9">
+        <animate attributeName="stop-color" values="#6d28d9;#4f46e5;#2563eb;#6d28d9" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#4338ca">
+        <animate attributeName="stop-color" values="#4338ca;#2563eb;#7c3aed;#4338ca" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#1d4ed8">
+        <animate attributeName="stop-color" values="#1d4ed8;#7c3aed;#4f46e5;#1d4ed8" dur="10s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="240" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="240" fill="url(#bg)" />
+
+    
+    <path d="M0,175 C300,225 900,125 1200,175 C1500,225 2100,125 2400,175 L2400,240 L0,240 Z" fill="rgba(255,255,255,0.14)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="10s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,195 C300,155 900,235 1200,195 C1500,155 2100,235 2400,195 L2400,240 L0,240 Z" fill="rgba(13,17,23,0.42)">
+      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="14s" repeatCount="indefinite" />
+    </path>
+
+    
+    <circle cx="150" cy="70" r="3" fill="rgba(255,255,255,0.5)">
+      <animate attributeName="cy" values="70;52;70" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1050" cy="85" r="4" fill="rgba(255,255,255,0.4)">
+      <animate attributeName="cy" values="85;62;85" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="930" cy="45" r="2.5" fill="rgba(255,255,255,0.45)">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <text x="600" y="108" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="58" font-weight="800" letter-spacing="4">
+      TANAWUTTANUN
+    </text>
+    <text x="600" y="148" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="18" font-weight="500" letter-spacing="0.5">
+      Data &amp; AI Enthusiast  |  Network &amp; IT Support  |  Web &amp; App Developer
+    </text>
+  </g>
+</svg>
